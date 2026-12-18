@@ -1,0 +1,25 @@
+# MAPLE HILLS（メープルヒルズ）公式サイト
+# 検索エンジン・AIクローラーへの案内
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://hirai1964-creator.github.io/maplehills/sitemap.xml

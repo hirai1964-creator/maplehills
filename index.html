@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAPLE HILLS（メープルヒルズ）｜三重大学そば・学生専用アパート</title>
+  <meta name="description" content="三重大学南門から徒歩5分、学生専用アパート「MAPLE HILLS（メープルヒルズ）」。全8室・1K（21.45㎡）・全室東向き。インターネット無料（Wi-Fi対応）、冷蔵庫・洗濯機付き、敷金・礼金なし。家賃2.7万円（新規・空室募集時）。近鉄江戸橋駅徒歩12分。" />
+
+  <!-- ファビコン：チョコレートブラウン背景に白の明朝体「M」 -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%233E2723'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='Georgia, serif' font-size='36' font-weight='500'%3EM%3C/text%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Shippori Mincho & Noto Sans JP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600&family=Shippori+Mincho:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            choco: {
+              DEFAULT: '#3E2723',
+              sub: '#5D4037',
+              accent: '#8D6E63',
+              light: '#D7CCC8',
+            },
+            offwhite: '#F8F5F0',
+          },
+          fontFamily: {
+            mincho: ['"Shippori Mincho"', 'serif'],
+            sans: ['"Noto Sans JP"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* 洗練されたタイポグラフィと滑らかなトランジション */
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      color: #3E2723;
+      background-color: #FFFFFF;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* アコーディオンの滑らかな開閉 */
+    .accordion-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+    .accordion-item.is-open .accordion-content {
+      grid-template-rows: 1fr;
+    }
+    .accordion-inner {
+      overflow: hidden;
+    }
+    .accordion-icon {
+      transition: transform 0.3s ease;
+    }
+    .accordion-item.is-open .accordion-icon {
+      transform: rotate(45deg);
+    }
+
+    /* ギャラリーカードのホバー演出 */
+    .gallery-card img,
+    .gallery-card svg {
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .gallery-card:hover svg {
+      transform: scale(1.04);
+    }
+
+    /* スクロールバーの上品な調整 */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F8F5F0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #8D6E63;
+      border-radius: 9999px;
+    }
+  </style>
+  <link rel="canonical" href="https://hirai1964-creator.github.io/maplehills/" />
+  <!-- OGP -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hirai1964-creator.github.io/maplehills/" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:site_name" content="MAPLE HILLS（メープルヒルズ）" />
+  <meta property="og:title" content="MAPLE HILLS（メープルヒルズ）｜三重大学そば・学生専用アパート" />
+  <meta property="og:description" content="三重大学南門から徒歩5分、全8室・1Kの学生専用アパート。ネット無料・家電付き・敷金礼金なし。家賃2.7万円（新規・空室募集時）。" />
+  <meta property="og:image" content="https://hirai1964-creator.github.io/maplehills/img/cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- 構造化データ：物件情報（AI・検索エンジン向け） -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ApartmentComplex",
+  "name": "MAPLE HILLS（メープルヒルズ）",
+  "alternateName": "メープルヒルズ",
+  "description": "三重大学南門から徒歩5分、学生専用アパート「MAPLE HILLS（メープルヒルズ）」。全8室・1K（21.45㎡）・全室東向き。インターネット無料（Wi-Fi対応）、冷蔵庫・洗濯機・エアコン・2口ガスコンロ付きで敷金・礼金なし。都市ガスと水道定額制で毎月の費用も抑えられます。三重大OBの大家が責任をもって管理し、入居開始以来、事故・事件の報告はありません（2026年12月現在）。近鉄江戸橋駅徒歩12分。",
+  "image": "img/cover.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "postalCode": "514-0001",
+    "addressRegion": "三重県",
+    "addressLocality": "津市",
+    "streetAddress": "江戸橋2丁目67-2",
+    "addressCountry": "JP"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 34.7408049,
+    "longitude": 136.5214378
+  },
+  "numberOfAccommodationUnits": 8,
+  "numberOfRooms": 1,
+  "floorSize": {
+    "@type": "QuantitativeValue",
+    "value": 21.45,
+    "unitCode": "MTK"
+  },
+  "petsAllowed": false,
+  "amenityFeature": [
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "インターネット無料（Wi-Fi対応）",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "冷蔵庫",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "洗濯機",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "エアコン",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "2口ガスコンロ（都市ガス）",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "温水洗浄便座",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "TVモニタ付インターホン",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "LEDシーリングライト（調光・調色）",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "バス・トイレ別",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "浴室干しバー",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "自転車置場",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "バイク置場",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "駐車場",
+      "value": true
+    }
+  ],
+  "makesOffer": {
+    "@type": "Offer",
+    "name": "1K 学生専用アパート（新規・空室募集時）",
+    "price": 27000,
+    "priceCurrency": "JPY",
+    "availability": "https://schema.org/OutOfStock",
+    "description": "現在満室のため募集停止中（2026年12月現在）。家賃27,000円/月、管理費3,000円/月、水道料金定額2,000円/月。敷金・礼金なし。"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+81-59-224-8808",
+    "contactType": "leasing",
+    "name": "（株）賃貸の窓口（管理会社）"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "築年月",
+      "value": "1994年3月"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "構造",
+      "value": "重量鉄骨造・2階建"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "三重大学南門",
+      "value": "徒歩約5分"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "近鉄江戸橋駅",
+      "value": "徒歩約12分"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "入居対象",
+      "value": "三重大学生専用"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "方角",
+      "value": "全室東向き"
+    }
+  ]
+}
+  </script>
+  <!-- 構造化データ：よくある質問 -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "現在、入居募集はしていますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "現在は満室のため、募集を停止しています。次回の募集は決まり次第、このページでご案内いたします。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "冷蔵庫や洗濯機は付いていますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。2026年から、全室に冷蔵庫・洗濯機を備え付けています。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "インターネットは使えますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。無料のWi-Fiをご利用いただけます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ペットは飼えますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "申し訳ありませんが、お部屋でのペット飼育はできません。トップ写真の犬は、大家の愛犬です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "入居中に設備のトラブルがあったらどうすればいいですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "管理会社（(株)賃貸の窓口）、または大家までご連絡ください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "入居に関する問い合わせ先は？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "管理会社（(株)賃貸の窓口）までお願いいたします。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "家賃と毎月の費用はいくらですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "家賃は27,000円／月です（新規・空室募集時）。管理費3,000円／月、水道料金は定額2,000円／月で、インターネットは無料（Wi-Fi対応）です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "三重大学までどのくらいかかりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "三重大学南門まで徒歩約5分です。近鉄名古屋線・江戸橋駅までは徒歩約12分です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "敷金・礼金はかかりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "敷金・礼金ともにかかりません。冷蔵庫・洗濯機・エアコン・2口ガスコンロが備え付けのため、引っ越しの初期費用を抑えられます。初期費用の詳細は管理会社までお問い合わせください。"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body class="selection:bg-choco selection:text-white">
+
+  <!-- =========================================================
+       1. スティッキーヘッダー
+       ========================================================= -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-choco/10 transition-shadow">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- ロゴ -->
+      <a href="#top" class="flex flex-col group">
+        <span class="font-mincho text-xl sm:text-2xl font-semibold tracking-[0.14em] text-choco group-hover:text-choco-sub transition-colors">
+          MAPLE HILLS
+        </span>
+        <span class="text-[10px] sm:text-[11px] tracking-[0.18em] text-choco-accent uppercase mt-0.5">
+          Your Home Away From Home
+        </span>
+      </a>
+
+      <!-- デスクトップナビゲーション -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-choco-sub">
+        <a href="#points" class="hover:text-choco transition-colors py-1">お勧めポイント</a>
+        <a href="#gallery" class="hover:text-choco transition-colors py-1">お部屋・設備</a>
+        <a href="#overview" class="hover:text-choco transition-colors py-1">物件概要</a>
+        <a href="#access" class="hover:text-choco transition-colors py-1">アクセス</a>
+        <a href="#faq" class="hover:text-choco transition-colors py-1">Q&amp;A</a>
+        <a href="#landlord" class="hover:text-choco transition-colors py-1">大家の紹介</a>
+        <a href="#contact" class="hover:text-choco transition-colors py-1">お問い合わせ</a>
+      </nav>
+
+      <!-- 右端：満室御礼ピルバッジ ＆ モバイルメニューボタン -->
+      <div class="flex items-center gap-3">
+        <a href="#contact" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-offwhite border border-choco/20 text-xs font-medium text-choco hover:bg-choco hover:text-white transition-colors">
+          <span class="w-1.5 h-1.5 rounded-full bg-choco-accent"></span>
+          <span>満室御礼</span>
+        </a>
+
+        <!-- ハンバーガーボタン（モバイル・タブレット） -->
+        <button id="mobile-menu-btn" type="button" aria-label="メニューを開く" class="lg:hidden p-2.5 rounded-lg text-choco hover:bg-offwhite transition-colors">
+          <svg id="icon-hamburger" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6l-12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- モバイルドロワーメニュー -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-choco/10 px-6 py-5 space-y-1 shadow-lg">
+      <a href="#points" class="mobile-nav-link block py-3 text-sm font-medium text-choco border-b border-choco/5">お勧めポイント</a>
+      <a href="#gallery" class="mobile-nav-link block py-3 text-sm font-medium text-choco border-b border-choco/5">お部屋・設備・共用部</a>
+      <a href="#overview" class="mobile-nav-link block py-3 text-sm font-medium text-choco border-b border-choco/5">物件概要</a>
+      <a href="#access" class="mobile-nav-link block py-3 text-sm font-medium text-choco border-b border-choco/5">アクセス・周辺環境</a>
+      <a href="#faq" class="mobile-nav-link block py-3 text-sm font-medium text-choco border-b border-choco/5">設備詳細・よくあるご質問</a>
+      <a href="#landlord" class="mobile-nav-link block py-3 text-sm font-medium text-choco border-b border-choco/5">大家の紹介</a>
+      <a href="#contact" class="mobile-nav-link block py-3 text-sm font-medium text-choco">管理会社・お問い合わせ</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =========================================================
+         2. ヒーローセクション（ファーストビュー）
+         ========================================================= -->
+    <section class="relative bg-choco text-white overflow-hidden">
+      <!-- 建築美アート（夕暮れ・マジックアワーのモダン外観プレースホルダー） -->
+      <div class="relative w-full">
+        <!-- 背景SVG：マジックアワーの空とチョコレートブラウン×オフホワイトのアパート -->
+        
+
+        <!-- ヒーローコンテンツ -->
+        <div class="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 py-14 sm:py-20 w-full">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+            <div class="order-2 lg:order-1 max-w-2xl">
+            <p class="inline-flex items-center gap-2 text-xs sm:text-sm tracking-[0.2em] text-choco-light uppercase mb-5">
+              <span class="w-8 h-px bg-choco-light/70"></span>
+              Mie University Area · Student Residence
+            </p>
+
+            <h1 class="font-mincho text-3xl sm:text-5xl lg:text-[54px] font-medium leading-[1.35] tracking-[0.06em] text-white mb-6">
+              学生生活を、<br class="sm:hidden" />ちょっと素敵に。
+            </h1>
+
+            <p class="text-sm sm:text-base text-offwhite/90 leading-relaxed mb-10 max-w-xl">三重大学徒歩圏内、津市の学生専用アパート「メープルヒルズ」。Wi-Fi無料・家電付きで、快適で安心な学生生活をサポートします。2026年から、冷蔵庫・洗濯機を備え付けました。初期費用を抑えられるだけでなく、引っ越しの際も負担が少なくなります。</p>
+
+            <!-- 満室御礼インフォメーションカード -->
+            <div class="bg-white/95 backdrop-blur-md text-choco rounded-2xl p-6 sm:p-7 shadow-2xl border border-white/40 max-w-xl">
+              <div class="flex items-center gap-2.5 mb-2.5">
+                <span class="inline-block px-2.5 py-0.5 rounded-full bg-choco text-white text-[11px] font-medium tracking-wider">満室御礼</span>
+                <span class="text-xs text-choco-accent font-medium">現在、募集停止中です</span>
+              </div>
+              <p class="text-sm text-choco-sub leading-relaxed mb-5">満室御礼 ― 現在、全室ご入居いただいております。次回の募集は、決まり次第ご案内いたします。（2026年12月現在）</p>
+              <a href="#contact" class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3.5 rounded-xl bg-choco text-white text-sm font-medium tracking-wide hover:bg-choco-sub transition-all shadow-md hover:shadow-lg">
+                <span>管理会社・お問い合わせはこちら</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                </svg>
+              </a>
+            </div>
+            </div>
+            <div class="order-1 lg:order-2">
+              <img src="img/cover.jpg" alt="MAPLE HILLSの建物と、手を振る大家の愛犬" class="w-full aspect-[4/5] object-cover rounded-2xl shadow-2xl border border-white/20" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. お勧めポイント 3つ（背景：#FFFFFF）
+         ========================================================= -->
+    <section id="points" class="bg-white py-20 sm:py-28">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <!-- セクション見出し -->
+        <div class="text-center max-w-2xl mx-auto mb-14 sm:mb-16">
+          <p class="text-xs tracking-[0.24em] text-choco-accent uppercase mb-3">Recommended Points</p>
+          <h2 class="font-mincho text-2xl sm:text-3xl font-medium tracking-[0.08em] text-choco mb-4">
+            メープルヒルズが選ばれる3つの理由
+          </h2>
+          <div class="w-12 h-px bg-choco-accent/60 mx-auto"></div>
+        </div>
+
+        <!-- 3カラムカード -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- 01 -->
+          <article class="bg-offwhite/70 rounded-2xl p-8 sm:p-9 border border-choco/5 hover:border-choco/15 transition-all hover:-translate-y-1">
+            <div class="flex items-baseline justify-between mb-6">
+              <span class="font-mincho text-4xl sm:text-5xl font-medium text-choco-accent/55 leading-none">01</span>
+              <span class="text-[11px] tracking-[0.15em] text-choco-accent uppercase">Comfort</span>
+            </div>
+            <h3 class="font-mincho text-xl font-semibold text-choco mb-4 leading-snug">
+              毎日の快適性
+            </h3>
+            <p class="text-sm text-choco-sub leading-[1.9]">
+              大学のすぐそばで、通学に便利です。お昼休みに一度戻ることも、余裕があります。日々の生活を考え、設備にもこだわっています。2026年から、冷蔵庫・洗濯機を備え付けました。バストイレセパレート（ウォシュレット付き）、浴室には洗濯物が干せるようバー設置。室内洗濯機置き場、照明はLEDを採用。屋根付き自転車置き場は無料です。原付バイクも駐車無料です。
+            </p>
+          </article>
+
+          <!-- 02 -->
+          <article class="bg-offwhite/70 rounded-2xl p-8 sm:p-9 border border-choco/5 hover:border-choco/15 transition-all hover:-translate-y-1">
+            <div class="flex items-baseline justify-between mb-6">
+              <span class="font-mincho text-4xl sm:text-5xl font-medium text-choco-accent/55 leading-none">02</span>
+              <span class="text-[11px] tracking-[0.15em] text-choco-accent uppercase">Safety</span>
+            </div>
+            <h3 class="font-mincho text-xl font-semibold text-choco mb-4 leading-snug">
+              安心安全
+            </h3>
+            <p class="text-sm text-choco-sub leading-[1.9]">
+              安心・安全の設備も整っています。女性の方でも安心してお過ごしいただけます。TVインターフォン、消火器は1階・2階に設置しています。立地は大学側で、周辺は街灯のある、落ち着いた住宅地です。管理体制は管理会社と大家ホットラインで、トラブル発生時は責任をもって最後まで対応します。入居開始以来、事故・事件の報告はありません（2026年12月現在）。
+            </p>
+          </article>
+
+          <!-- 03 -->
+          <article class="bg-offwhite/70 rounded-2xl p-8 sm:p-9 border border-choco/5 hover:border-choco/15 transition-all hover:-translate-y-1">
+            <div class="flex items-baseline justify-between mb-6">
+              <span class="font-mincho text-4xl sm:text-5xl font-medium text-choco-accent/55 leading-none">03</span>
+              <span class="text-[11px] tracking-[0.15em] text-choco-accent uppercase">Economy</span>
+            </div>
+            <h3 class="font-mincho text-xl font-semibold text-choco mb-4 leading-snug">
+              経済的
+            </h3>
+            <p class="text-sm text-choco-sub leading-[1.9]">
+              これだけの内容でありながら家賃は2.7万円と経済的です（新規・空室募集時）。2026年から、冷蔵庫・洗濯機を備え付けました。また、都市ガスを使用し、家賃以外の光熱費も抑えられます。照明はLED、インターネットは無料（Wi-Fi対応）です。水道料金は定額2000円と、とてもお得です。※都市ガスはプロパンガスと比較してお得です。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. お部屋・設備・共用部ギャラリー（背景：#F8F5F0）
+         ========================================================= -->
+    <section id="gallery" class="bg-offwhite py-20 sm:py-28">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <!-- セクション見出し -->
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <p class="text-xs tracking-[0.24em] text-choco-accent uppercase mb-3">Rooms &amp; Details</p>
+          <h2 class="font-mincho text-2xl sm:text-3xl font-medium tracking-[0.08em] text-choco mb-4">
+            お部屋・設備・共用部
+          </h2>
+          <p class="text-sm text-choco-sub leading-relaxed">
+            お部屋・設備・共用部の様子です。各カードをクリックすると拡大表示されます。
+          </p>
+        </div>
+
+        <!-- フィルタタブ -->
+        <div class="flex flex-wrap justify-center gap-2.5 mb-12" role="tablist" aria-label="ギャラリーフィルター">
+          <button type="button" data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-choco text-white transition-all shadow-sm">
+            すべて（9）
+          </button>
+          <button type="button" data-filter="room" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white text-choco-sub border border-choco/15 hover:border-choco/40 transition-all">
+            お部屋・設備（4）
+          </button>
+          <button type="button" data-filter="exterior" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white text-choco-sub border border-choco/15 hover:border-choco/40 transition-all">
+            外観・共用部（5）
+          </button>
+        </div>
+
+        <!-- 4:3 統一グリッド（6枚） -->
+        <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+          <div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="room"
+               data-title="明るく落ち着いた居室"
+               data-desc="全室東向きで、朝日と共に気持ちよく起きることが出来ます。キッチンと洋室はアコーディオンカーテンで区切られており、閉めれば独立性の高い洋室に、オープン状態であれば広々と使えます。"
+               data-tip="1K・21.45㎡。狭すぎず、広すぎず、使い勝手のいいお部屋です。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <svg class="w-full h-full object-cover" viewBox="0 0 400 300" aria-hidden="true">
+                <rect width="400" height="300" fill="#F2ECE4" />
+                <polygon points="0,220 400,220 400,300 0,300" fill="#D5C2B0" />
+                <rect x="230" y="42" width="130" height="145" fill="#FFFFFF" stroke="#5D4037" stroke-width="5" />
+                <line x1="295" y1="42" x2="295" y2="187" stroke="#5D4037" stroke-width="3" />
+                <polygon points="230,187 120,260 320,260 360,187" fill="#FFF8E7" opacity="0.55" />
+                <rect x="45" y="160" width="115" height="65" rx="4" fill="#5D4037" />
+                <rect x="52" y="167" width="101" height="22" rx="2" fill="#F8F5F0" />
+                <rect x="172" y="175" width="38" height="50" rx="2" fill="#8D6E63" />
+              </svg>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">お部屋・設備</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">明るく落ち着いた居室</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">全室東向き・1K（21.45㎡）</p>
+            </div>
+          </div>
+          <div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="room"
+               data-title="使いやすいキッチン"
+               data-desc="シンクは一人暮らしの自炊には十分な大きさです。都市ガスで経済的です。（※写真にはありませんが、2口ガスコンロ付きです）"
+               data-tip="洗濯機・冷蔵庫・2口コンロ付きです。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <svg class="w-full h-full object-cover" viewBox="0 0 400 300" aria-hidden="true">
+                <rect width="400" height="300" fill="#F5F1EB" />
+                <rect x="45" y="150" width="310" height="115" rx="3" fill="#4E342E" />
+                <rect x="40" y="142" width="320" height="14" rx="2" fill="#FFFFFF" />
+                <rect x="90" y="50" width="220" height="62" rx="3" fill="#D7CCC8" />
+                <path d="M150 142 v-28 a14 14 0 0 1 28 0 v6" fill="none" stroke="#8D6E63" stroke-width="5" stroke-linecap="round" />
+                <circle cx="265" cy="148" r="16" fill="#3E2723" opacity="0.25" />
+                <rect x="130" y="190" width="50" height="4" rx="2" fill="#D7CCC8" />
+                <rect x="220" y="190" width="50" height="4" rx="2" fill="#D7CCC8" />
+              </svg>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">お部屋・設備</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">使いやすいキッチン</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">洗濯機・冷蔵庫・2口ガスコンロ付き</p>
+            </div>
+          </div>
+          <div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="room"
+               data-title="収納と室内照明"
+               data-desc="大型ハンガーを設置してありますので、たくさんの洋服も収納できます。照明は全室、アイリスオーヤマのLEDシーリングライトを採用しています。"
+               data-tip="照明はリモコンで調光・調色ができます。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <img src="img/lighting.jpg" alt="アイリスオーヤマ LEDシーリングライト（8畳用）" class="w-full h-full object-cover" loading="lazy" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">お部屋・設備</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">収納と室内照明</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">大型ハンガー／LEDシーリングライト（調光・調色）</p>
+            </div>
+          </div>
+          <div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="room"
+               data-title="トイレ・浴室"
+               data-desc="トイレはウォシュレット付。照明はセンサーLEDと快適で使いやすいようにしてあります。浴室干しが出来るようにバー設置してあります。シャワーは使いやすいシングルレバーです。"
+               data-tip="バストイレセパレート（ウォシュレット付き）です。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <svg class="w-full h-full object-cover" viewBox="0 0 400 300" aria-hidden="true">
+                <rect width="400" height="300" fill="#EFEAE2" />
+                <rect x="148" y="92" width="104" height="84" rx="8" fill="none" stroke="#8D6E63" stroke-width="4" />
+                <circle cx="176" cy="120" r="9" fill="#8D6E63" />
+                <path d="M156 168 L196 130 L224 154 L238 142 L246 168 Z" fill="#8D6E63" opacity="0.7" />
+                <text x="200" y="208" text-anchor="middle" fill="#8D6E63" font-size="12" letter-spacing="3">PHOTO</text>
+              </svg>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">お部屋・設備</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">トイレ・浴室</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">ウォシュレット／浴室干しバー付き</p>
+            </div>
+          </div>
+          <div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="exterior"
+               data-title="MAPLE HILLSの外観"
+               data-desc="重量鉄骨でしっかりした建物です。大学まで安全な道で通学にも安心です。"
+               data-tip="入居開始以来、事故・事件の報告はありません（2026年12月現在）。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <img src="img/exterior.jpg" alt="MAPLE HILLSの外観" class="w-full h-full object-cover" loading="lazy" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">外観・共用部</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">MAPLE HILLSの外観</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">重量鉄骨・リノベーション済みの外観</p>
+            </div>
+          </div>
+          <div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="exterior"
+               data-title="お部屋へのアプローチ"
+               data-desc="自転車置き場からお部屋へ続くアプローチと外階段です。"
+               data-tip="集合ポストはエントランスに設置してあります。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <img src="img/approach.jpg" alt="お部屋へのアプローチ" class="w-full h-full object-cover" loading="lazy" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">外観・共用部</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">お部屋へのアプローチ</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">お部屋へのアプローチ1F</p>
+            </div>
+          </div>
+          <div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="exterior"
+               data-title="自転車置場とバイク置場（無料）"
+               data-desc="屋根付き自転車置き場は無料です。原付バイクも駐車無料です。"
+               data-tip="屋根付きなので、雨の日も安心です。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <img src="img/bicycle2.jpg" alt="自転車置場とバイク置場" class="w-full h-full object-cover" loading="lazy" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">外観・共用部</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">自転車置場とバイク置場（無料）</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">屋根付き・駐車無料</p>
+            </div>
+          </div>
+          <div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="exterior"
+               data-title="集合ポスト・共用部"
+               data-desc="集合ポスト、消火器は1F・2Fに設置しています。もしもに備え、トラブル時の連絡先を玄関ドアに表示してあります。"
+               data-tip="管理体制は管理会社と大家ホットラインです。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <svg class="w-full h-full object-cover" viewBox="0 0 400 300" aria-hidden="true">
+                <rect width="400" height="300" fill="#EFEAE2" />
+                <rect x="148" y="92" width="104" height="84" rx="8" fill="none" stroke="#8D6E63" stroke-width="4" />
+                <circle cx="176" cy="120" r="9" fill="#8D6E63" />
+                <path d="M156 168 L196 130 L224 154 L238 142 L246 168 Z" fill="#8D6E63" opacity="0.7" />
+                <text x="200" y="208" text-anchor="middle" fill="#8D6E63" font-size="12" letter-spacing="3">PHOTO</text>
+              </svg>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">外観・共用部</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">集合ポスト・共用部</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">集合ポスト／消火器は1F・2Fに設置</p>
+            </div>
+          </div>
+          <div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="exterior"
+               data-title="防犯面も安心な夜のライトアップ"
+               data-desc="防犯対策としてライトアップ。周辺は街灯のある、落ち着いた住宅地です。"
+               data-tip="女性の方でも安心してお過ごしいただけます。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <svg class="w-full h-full object-cover" viewBox="0 0 400 300" aria-hidden="true">
+                <defs>
+                  <radialGradient id="entryGlow" cx="50%" cy="35%" r="55%">
+                    <stop offset="0%" stop-color="#FFE0A3" stop-opacity="0.9" />
+                    <stop offset="50%" stop-color="#D99B52" stop-opacity="0.3" />
+                    <stop offset="100%" stop-color="#261B19" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <rect width="400" height="300" fill="#261B19" />
+                <circle cx="200" cy="105" r="115" fill="url(#entryGlow)" />
+                <rect x="135" y="110" width="130" height="160" fill="#3E2723" stroke="#5D4037" stroke-width="2" />
+                <rect x="165" y="135" width="70" height="135" fill="#5D4037" />
+                <rect x="175" y="148" width="50" height="55" fill="#FFE0A3" opacity="0.75" />
+                <rect x="188" y="88" width="24" height="14" rx="2" fill="#FFF3D6" />
+              </svg>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">外観・共用部</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">防犯面も安心な夜のライトアップ</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">防犯対策としてライトアップ</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. アクセス・周辺環境（背景：#FFFFFF）
+         ========================================================= -->
+        <!-- =========================================================
+         4.5 物件概要（背景：#FFFFFF）
+         ========================================================= -->
+    <section id="overview" class="bg-white py-20 sm:py-28">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <p class="text-xs tracking-[0.24em] text-choco-accent uppercase mb-3">Property Overview</p>
+          <h2 class="font-mincho text-2xl sm:text-3xl font-medium tracking-[0.08em] text-choco mb-4">
+            物件概要
+          </h2>
+          <div class="w-12 h-px bg-choco-accent/60 mx-auto"></div>
+        </div>
+
+        <div class="max-w-3xl mx-auto bg-offwhite rounded-2xl border border-choco/10 overflow-hidden">
+          <dl class="divide-y divide-choco/10 text-sm">
+            <div class="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-1 sm:gap-4 px-6 py-4">
+              <dt class="font-medium text-choco">所在地</dt>
+              <dd class="text-choco-sub leading-relaxed">〒514-0001 三重県津市江戸橋2丁目67-2</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-1 sm:gap-4 px-6 py-4">
+              <dt class="font-medium text-choco">交通</dt>
+              <dd class="text-choco-sub leading-relaxed">三重大学南門 徒歩約5分／近鉄名古屋線 江戸橋駅 徒歩約12分</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-1 sm:gap-4 px-6 py-4">
+              <dt class="font-medium text-choco">構造・築年</dt>
+              <dd class="text-choco-sub leading-relaxed">重量鉄骨造・2階建／1994年3月築</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-1 sm:gap-4 px-6 py-4">
+              <dt class="font-medium text-choco">間取り</dt>
+              <dd class="text-choco-sub leading-relaxed">1K（21.45㎡）・全室東向き</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-1 sm:gap-4 px-6 py-4">
+              <dt class="font-medium text-choco">総戸数</dt>
+              <dd class="text-choco-sub leading-relaxed">8戸</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-1 sm:gap-4 px-6 py-4">
+              <dt class="font-medium text-choco">家賃</dt>
+              <dd class="text-choco-sub leading-relaxed">27,000円／月（新規・空室募集時）</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-1 sm:gap-4 px-6 py-4">
+              <dt class="font-medium text-choco">管理費</dt>
+              <dd class="text-choco-sub leading-relaxed">3,000円／月</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-1 sm:gap-4 px-6 py-4">
+              <dt class="font-medium text-choco">水道料金</dt>
+              <dd class="text-choco-sub leading-relaxed">定額2,000円／月</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-1 sm:gap-4 px-6 py-4">
+              <dt class="font-medium text-choco">敷金・礼金</dt>
+              <dd class="text-choco-sub leading-relaxed">なし</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-1 sm:gap-4 px-6 py-4">
+              <dt class="font-medium text-choco">設備</dt>
+              <dd class="text-choco-sub leading-relaxed">インターネット無料（Wi-Fi対応）、冷蔵庫、洗濯機、エアコン、2口ガスコンロ（都市ガス）、温水洗浄便座、TVモニタ付インターホン、LEDシーリングライト（調光・調色）、バス・トイレ別、浴室干しバー、収納（大型ハンガー）</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-1 sm:gap-4 px-6 py-4">
+              <dt class="font-medium text-choco">共用部</dt>
+              <dd class="text-choco-sub leading-relaxed">自転車置場・バイク置場（無料）、駐車場、集合ポスト、消火器（1F・2F）</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-1 sm:gap-4 px-6 py-4">
+              <dt class="font-medium text-choco">入居対象</dt>
+              <dd class="text-choco-sub leading-relaxed">三重大学生専用（ペット不可）</dd>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-1 sm:gap-4 px-6 py-4">
+              <dt class="font-medium text-choco">募集状況</dt>
+              <dd class="text-choco-sub leading-relaxed">現在満室のため募集停止中（2026年12月現在）</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="access" class="bg-offwhite py-20 sm:py-28">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <p class="text-xs tracking-[0.24em] text-choco-accent uppercase mb-3">Access &amp; Location</p>
+          <h2 class="font-mincho text-2xl sm:text-3xl font-medium tracking-[0.08em] text-choco mb-4">
+            アクセス・周辺環境
+          </h2>
+          <div class="w-12 h-px bg-choco-accent/60 mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <!-- 左側：Googleマップ埋め込み -->
+          <div class="lg:col-span-7">
+            <div class="rounded-2xl overflow-hidden shadow-md border border-choco/10 bg-offwhite aspect-[4/3] sm:aspect-[16/11]">
+              <iframe
+                title="MAPLE HILLS 所在地マップ（三重県津市江戸橋2丁目）"
+                src="https://maps.google.com/maps?q=%E4%B8%89%E9%87%8D%E7%9C%8C%E6%B4%A5%E5%B8%82%E6%B1%9F%E6%88%B8%E6%A9%8B2%E4%B8%81%E7%9B%AE67-2&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                class="w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+          <!-- 右側：数字で見せるアクセス情報 -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="divide-y divide-choco/10 border-y border-choco/10">
+              <div class="py-5 flex items-baseline justify-between gap-4">
+                <div>
+                  <p class="text-xs text-choco-accent mb-1">通学エリア</p>
+                  <p class="font-mincho text-base sm:text-lg font-medium text-choco">三重大学 南門（江戸橋キャンパス）</p>
+                </div>
+                <div class="text-right shrink-0">
+                  <span class="text-xs text-choco-sub mr-1">徒歩 約</span>
+                  <span class="font-mincho text-3xl sm:text-4xl font-semibold text-choco">5</span>
+                  <span class="text-xs text-choco-sub ml-0.5">分</span>
+                </div>
+              </div>
+
+              <div class="py-5 flex items-baseline justify-between gap-4">
+                <div>
+                  <p class="text-xs text-choco-accent mb-1">最寄り駅</p>
+                  <p class="font-mincho text-base sm:text-lg font-medium text-choco">近鉄名古屋線「江戸橋」駅</p>
+                </div>
+                <div class="text-right shrink-0">
+                  <span class="text-xs text-choco-sub mr-1">徒歩 約</span>
+                  <span class="font-mincho text-3xl sm:text-4xl font-semibold text-choco">12</span>
+                  <span class="text-xs text-choco-sub ml-0.5">分</span>
+                </div>
+              </div>
+
+              <div class="py-5 flex items-baseline justify-between gap-4">
+                <div>
+                  <p class="text-xs text-choco-accent mb-1">毎日のお買い物</p>
+                  <p class="font-mincho text-base sm:text-lg font-medium text-choco">最寄りコンビニ・スーパー</p>
+                </div>
+                <div class="text-right shrink-0">
+                  <span class="text-xs text-choco-sub mr-1">徒歩</span>
+                  <span class="font-mincho text-2xl sm:text-3xl font-semibold text-choco">圏内</span>
+                  
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-offwhite rounded-xl p-5 border border-choco/5">
+              <p class="text-xs text-choco-accent mb-1">所在地</p>
+              <p class="text-sm font-medium text-choco mb-2">〒514-0001 三重県津市江戸橋2丁目67-2</p>
+              <p class="text-[11px] text-choco-accent">※徒歩分数は目安です。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. 設備詳細・よくあるご質問（背景：#F8F5F0）
+         ========================================================= -->
+    <section id="faq" class="bg-white py-20 sm:py-28">
+      <div class="max-w-4xl mx-auto px-5 sm:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <p class="text-xs tracking-[0.24em] text-choco-accent uppercase mb-3">Details &amp; Q&amp;A</p>
+          <h2 class="font-mincho text-2xl sm:text-3xl font-medium tracking-[0.08em] text-choco mb-4">
+            設備詳細・よくあるご質問
+          </h2>
+          <p class="text-sm text-choco-sub">
+            入居前によくいただくご質問をまとめました。
+          </p>
+        </div>
+
+        <!-- アコーディオンリスト -->
+        <div class="space-y-4">
+          <!-- Q1 -->
+          <div class="accordion-item bg-white rounded-2xl border border-choco/10 shadow-sm overflow-hidden">
+            <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-offwhite/50 transition-colors" aria-expanded="false">
+              <span class="flex items-center gap-3.5">
+                <span class="font-mincho text-lg font-semibold text-choco-accent">Q1.</span>
+                <span class="font-medium text-sm sm:text-base text-choco">現在、入居募集はしていますか？</span>
+              </span>
+              <span class="accordion-icon w-7 h-7 rounded-full bg-offwhite flex items-center justify-center text-choco shrink-0 text-lg leading-none">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <div class="px-6 pb-6 pt-1 text-sm text-choco-sub leading-[1.9] border-t border-choco/5">
+                  現在は満室のため、募集を停止しています。次回の募集は決まり次第、このページでご案内いたします。
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Q2 -->
+          <div class="accordion-item bg-white rounded-2xl border border-choco/10 shadow-sm overflow-hidden">
+            <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-offwhite/50 transition-colors" aria-expanded="false">
+              <span class="flex items-center gap-3.5">
+                <span class="font-mincho text-lg font-semibold text-choco-accent">Q2.</span>
+                <span class="font-medium text-sm sm:text-base text-choco">冷蔵庫や洗濯機は付いていますか？</span>
+              </span>
+              <span class="accordion-icon w-7 h-7 rounded-full bg-offwhite flex items-center justify-center text-choco shrink-0 text-lg leading-none">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <div class="px-6 pb-6 pt-1 text-sm text-choco-sub leading-[1.9] border-t border-choco/5">
+                  はい。2026年から、全室に冷蔵庫・洗濯機を備え付けています。
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Q3 -->
+          <div class="accordion-item bg-white rounded-2xl border border-choco/10 shadow-sm overflow-hidden">
+            <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-offwhite/50 transition-colors" aria-expanded="false">
+              <span class="flex items-center gap-3.5">
+                <span class="font-mincho text-lg font-semibold text-choco-accent">Q3.</span>
+                <span class="font-medium text-sm sm:text-base text-choco">インターネットは使えますか？</span>
+              </span>
+              <span class="accordion-icon w-7 h-7 rounded-full bg-offwhite flex items-center justify-center text-choco shrink-0 text-lg leading-none">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <div class="px-6 pb-6 pt-1 text-sm text-choco-sub leading-[1.9] border-t border-choco/5">
+                  はい。無料のWi-Fiをご利用いただけます。
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Q4 -->
+          <div class="accordion-item bg-white rounded-2xl border border-choco/10 shadow-sm overflow-hidden">
+            <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-offwhite/50 transition-colors" aria-expanded="false">
+              <span class="flex items-center gap-3.5">
+                <span class="font-mincho text-lg font-semibold text-choco-accent">Q4.</span>
+                <span class="font-medium text-sm sm:text-base text-choco">ペットは飼えますか？</span>
+              </span>
+              <span class="accordion-icon w-7 h-7 rounded-full bg-offwhite flex items-center justify-center text-choco shrink-0 text-lg leading-none">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <div class="px-6 pb-6 pt-1 text-sm text-choco-sub leading-[1.9] border-t border-choco/5">
+                  申し訳ありませんが、お部屋でのペット飼育はできません。トップ写真の犬は、大家の愛犬です。
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Q5 -->
+          <div class="accordion-item bg-white rounded-2xl border border-choco/10 shadow-sm overflow-hidden">
+            <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-offwhite/50 transition-colors" aria-expanded="false">
+              <span class="flex items-center gap-3.5">
+                <span class="font-mincho text-lg font-semibold text-choco-accent">Q5.</span>
+                <span class="font-medium text-sm sm:text-base text-choco">入居中に設備のトラブルがあったらどうすればいいですか？</span>
+              </span>
+              <span class="accordion-icon w-7 h-7 rounded-full bg-offwhite flex items-center justify-center text-choco shrink-0 text-lg leading-none">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <div class="px-6 pb-6 pt-1 text-sm text-choco-sub leading-[1.9] border-t border-choco/5">
+                  管理会社（(株)賃貸の窓口）、または大家までご連絡ください。
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Q6 -->
+          <div class="accordion-item bg-white rounded-2xl border border-choco/10 shadow-sm overflow-hidden">
+            <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-offwhite/50 transition-colors" aria-expanded="false">
+              <span class="flex items-center gap-3.5">
+                <span class="font-mincho text-lg font-semibold text-choco-accent">Q6.</span>
+                <span class="font-medium text-sm sm:text-base text-choco">入居に関する問い合わせ先は？</span>
+              </span>
+              <span class="accordion-icon w-7 h-7 rounded-full bg-offwhite flex items-center justify-center text-choco shrink-0 text-lg leading-none">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <div class="px-6 pb-6 pt-1 text-sm text-choco-sub leading-[1.9] border-t border-choco/5">
+                  管理会社（(株)賃貸の窓口）までお願いいたします。
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Q7 -->
+          <div class="accordion-item bg-white rounded-2xl border border-choco/10 shadow-sm overflow-hidden">
+            <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-offwhite/50 transition-colors" aria-expanded="false">
+              <span class="flex items-center gap-3.5">
+                <span class="font-mincho text-lg font-semibold text-choco-accent">Q7.</span>
+                <span class="font-medium text-sm sm:text-base text-choco">家賃と毎月の費用はいくらですか？</span>
+              </span>
+              <span class="accordion-icon w-7 h-7 rounded-full bg-offwhite flex items-center justify-center text-choco shrink-0 text-lg leading-none">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <div class="px-6 pb-6 pt-1 text-sm text-choco-sub leading-[1.9] border-t border-choco/5">
+                  家賃は27,000円／月です（新規・空室募集時）。管理費3,000円／月、水道料金は定額2,000円／月で、インターネットは無料（Wi-Fi対応）です。
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Q8 -->
+          <div class="accordion-item bg-white rounded-2xl border border-choco/10 shadow-sm overflow-hidden">
+            <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-offwhite/50 transition-colors" aria-expanded="false">
+              <span class="flex items-center gap-3.5">
+                <span class="font-mincho text-lg font-semibold text-choco-accent">Q8.</span>
+                <span class="font-medium text-sm sm:text-base text-choco">三重大学までどのくらいかかりますか？</span>
+              </span>
+              <span class="accordion-icon w-7 h-7 rounded-full bg-offwhite flex items-center justify-center text-choco shrink-0 text-lg leading-none">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <div class="px-6 pb-6 pt-1 text-sm text-choco-sub leading-[1.9] border-t border-choco/5">
+                  三重大学南門まで徒歩約5分です。近鉄名古屋線・江戸橋駅までは徒歩約12分です。
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Q9 -->
+          <div class="accordion-item bg-white rounded-2xl border border-choco/10 shadow-sm overflow-hidden">
+            <button type="button" class="accordion-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-offwhite/50 transition-colors" aria-expanded="false">
+              <span class="flex items-center gap-3.5">
+                <span class="font-mincho text-lg font-semibold text-choco-accent">Q9.</span>
+                <span class="font-medium text-sm sm:text-base text-choco">敷金・礼金はかかりますか？</span>
+              </span>
+              <span class="accordion-icon w-7 h-7 rounded-full bg-offwhite flex items-center justify-center text-choco shrink-0 text-lg leading-none">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner">
+                <div class="px-6 pb-6 pt-1 text-sm text-choco-sub leading-[1.9] border-t border-choco/5">
+                  敷金・礼金ともにかかりません。冷蔵庫・洗濯機・エアコン・2口ガスコンロが備え付けのため、引っ越しの初期費用を抑えられます。初期費用の詳細は管理会社までお問い合わせください。
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. 大家の紹介（背景：#FFFFFF）
+         ========================================================= -->
+    <section id="landlord" class="bg-offwhite py-20 sm:py-28">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <!-- 左側：モノクロ〜セピア風ポートレート ＆ 看板犬カード -->
+          <div class="lg:col-span-5 space-y-6">
+            <!-- 大家ポートレート枠 -->
+            <div class="rounded-2xl overflow-hidden bg-[#EAE4DC] border border-choco/10 shadow-sm">
+              <div class="aspect-[4/3] relative flex items-center justify-center bg-gradient-to-br from-[#6B5B53] to-[#3E2723]"><img src="img/hero.jpg" alt="MAPLE HILLSと駐車場の愛犬2匹" class="absolute inset-0 w-full h-full object-cover" /><span class="absolute bottom-3 left-3 right-3 px-3 py-1.5 rounded-lg bg-black/50 backdrop-blur-sm text-[11px] text-white/90 text-center">建物と、駐車場の愛犬2匹</span></div>
+            </div>
+
+            <!-- ヘッダーからお引っ越ししてきた愛犬2匹のほっこりカード -->
+            <div class="bg-offwhite rounded-2xl p-5 border border-choco/10 flex items-center gap-4">
+              <div class="w-24 h-20 rounded-xl bg-[#D7CCC8]/60 shrink-0 flex items-center justify-center overflow-hidden">
+                <img src="img/dogs.jpg" alt="手を振る愛犬" class="w-full h-full object-cover" />
+              </div>
+              <div>
+                <p class="font-mincho text-sm font-semibold text-choco mb-1">
+                  大家の愛犬たち
+                </p>
+                <p class="text-xs text-choco-sub leading-relaxed">
+                  トップ写真に写っているのは、大家の愛犬2匹です。<br />
+                  <span class="text-choco-accent">（※お部屋でのペット飼育はできません）</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 右側：エディトリアル調メッセージ -->
+          <div class="lg:col-span-7 lg:pl-4">
+            <p class="text-xs tracking-[0.24em] text-choco-accent uppercase mb-3">Message from the Owner</p>
+            <h2 class="font-mincho text-2xl sm:text-3xl font-medium leading-[1.45] tracking-[0.06em] text-choco mb-6">
+              学生生活の「第二の我が家」を目指して
+            </h2>
+            <div class="w-12 h-px bg-choco-accent/60 mb-8"></div>
+
+            <div class="space-y-5 text-sm sm:text-[15px] text-choco-sub leading-[2]">
+              <p>
+                三重大OBの大家です。
+              </p>
+              <p>
+                後輩の皆様が楽しく充実した学生生活を送れるよう、快適、安心、経済的な部屋を責任もって提供しています。
+              </p>
+              <p>
+                充実した学生ライフを応援いたします。
+              </p>
+            </div>
+
+            <div class="mt-8 pt-6 border-t border-choco/10 flex items-center justify-between">
+              <div>
+                <p class="text-xs text-choco-accent">MAPLE HILLS オーナー</p>
+                <p class="font-mincho text-base font-medium text-choco mt-0.5">メープルヒルズ 大家（三重大OB）</p>
+              </div>
+              <span class="text-xs text-choco-accent tracking-widest uppercase">Tsu, Mie</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. 管理会社・お問い合わせ（背景：#F8F5F0）
+         ========================================================= -->
+    <section id="contact" class="bg-white py-20 sm:py-28">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <p class="text-xs tracking-[0.24em] text-choco-accent uppercase mb-3">Contact &amp; Schedule</p>
+          <h2 class="font-mincho text-2xl sm:text-3xl font-medium tracking-[0.08em] text-choco mb-4">
+            管理会社へのお問い合わせ
+          </h2>
+          <p class="text-sm text-choco-sub leading-relaxed">
+            おかげさまで現在満室となっております。入居に関するお問い合わせは、管理会社（(株)賃貸の窓口）にて承っております。
+          </p>
+        </div>
+
+        <!-- 年間スケジュール目安 -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-12">
+          <div class="bg-white rounded-2xl p-6 border border-choco/10 text-center">
+            <span class="inline-block px-3 py-1 rounded-full bg-offwhite text-xs font-medium text-choco-accent mb-3">STEP 01</span>
+            <p class="font-mincho text-lg font-semibold text-choco mb-1">現在の状況</p>
+            <p class="text-xs text-choco-sub leading-relaxed">全8室満室のため、<br />募集を停止しています</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-choco/10 text-center">
+            <span class="inline-block px-3 py-1 rounded-full bg-offwhite text-xs font-medium text-choco-accent mb-3">STEP 02</span>
+            <p class="font-mincho text-lg font-semibold text-choco mb-1">次回の募集</p>
+            <p class="text-xs text-choco-sub leading-relaxed">決まり次第、<br />このページでご案内いたします</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-choco/10 text-center">
+            <span class="inline-block px-3 py-1 rounded-full bg-offwhite text-xs font-medium text-choco-accent mb-3">STEP 03</span>
+            <p class="font-mincho text-lg font-semibold text-choco mb-1">お問い合わせ</p>
+            <p class="text-xs text-choco-sub leading-relaxed">管理会社（(株)賃貸の窓口）まで<br />お願いいたします</p>
+          </div>
+        </div>
+
+        <!-- 管理会社情報カード -->
+        <div class="bg-white rounded-2xl p-7 sm:p-10 shadow-sm border border-choco/10">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+            <div class="md:col-span-7 space-y-3">
+              <p class="text-xs tracking-[0.18em] text-choco-accent uppercase">Management Company</p>
+              <h3 class="font-mincho text-xl sm:text-2xl font-semibold text-choco">
+                (株)賃貸の窓口
+              </h3>
+              <dl class="text-sm text-choco-sub space-y-2 pt-2">
+                <div class="flex flex-col sm:flex-row sm:gap-4">
+                  <dt class="text-choco-accent w-24 shrink-0">電話番号</dt>
+                  <dd class="font-medium text-choco">059-224-8808</dd>
+                </div>
+                <div class="flex flex-col sm:flex-row sm:gap-4">
+                  <dt class="text-choco-accent w-24 shrink-0">住所</dt>
+                  <dd>三重県津市栄町4丁目263番地 G1ビル1階</dd>
+                </div>
+                <div class="flex flex-col sm:flex-row sm:gap-4">
+                  <dt class="text-choco-accent w-24 shrink-0">ひとこと</dt>
+                  <dd>管理をお願いしている管理会社です。しっかりとした対応をしてくださるので、安心してお任せできます。</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="md:col-span-5 flex flex-col items-stretch justify-center gap-3">
+              <a href="tel:0592248808" class="w-full py-4 px-6 rounded-xl bg-choco text-white text-sm font-medium tracking-wide hover:bg-choco-sub transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2">
+                <span>管理会社へ電話する</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+              <p class="text-[11px] text-center text-choco-accent">
+                入居に関するお問い合わせは、こちらへお電話ください。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       9. フッター（背景：#3E2723 / 文字：#F8F5F0）
+       ========================================================= -->
+  <footer class="bg-choco text-offwhite py-14">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-white/15">
+        <div>
+          <p class="font-mincho text-2xl tracking-[0.14em] text-white">MAPLE HILLS</p>
+          <p class="text-xs tracking-[0.18em] text-choco-light uppercase mt-1">Your Home Away From Home</p>
+          <p class="text-xs text-offwhite/75 mt-3">〒514-0001 三重県津市江戸橋2丁目67-2（三重大学そば・全8室）</p>
+        </div>
+
+        <nav class="flex flex-wrap gap-x-6 gap-y-2 text-xs text-offwhite/80">
+          <a href="#points" class="hover:text-white transition-colors">お勧めポイント</a>
+          <a href="#gallery" class="hover:text-white transition-colors">お部屋・設備</a>
+          <a href="#overview" class="hover:text-white transition-colors">物件概要</a>
+          <a href="#access" class="hover:text-white transition-colors">アクセス</a>
+          <a href="#faq" class="hover:text-white transition-colors">Q&amp;A</a>
+          <a href="#landlord" class="hover:text-white transition-colors">大家の紹介</a>
+          <a href="#contact" class="hover:text-white transition-colors">お問い合わせ</a>
+        </nav>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-offwhite/60">
+        <p>&copy; MAPLE HILLS. All Rights Reserved.</p>
+        <p>Student Residence in Edobashi, Tsu City, Mie</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       ライトボックスモーダル（ギャラリー拡大表示）
+       ========================================================= -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-xs hidden items-center justify-center p-4 sm:p-6">
+    <div class="bg-white rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-choco/10">
+        <h3 id="lightbox-title" class="font-mincho text-lg font-semibold text-choco"></h3>
+        <button id="close-lightbox-btn" type="button" aria-label="閉じる" class="p-1.5 rounded-lg text-choco hover:bg-offwhite">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="lightbox-visual" class="aspect-[4/3] w-full bg-offwhite"></div>
+      <div class="p-6 space-y-3">
+        <p id="lightbox-desc" class="text-sm text-choco-sub leading-relaxed"></p>
+        <p id="lightbox-tip" class="text-xs text-choco-accent bg-offwhite p-3 rounded-xl"></p>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <!-- =========================================================
+       JavaScript：インタラクション・ファビコン生成・コピー機能
+       ========================================================= -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // モバイルメニュー開閉
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconHamburger = document.getElementById('icon-hamburger');
+      const iconClose = document.getElementById('icon-close');
+
+      const toggleMobileMenu = (forceClose = false) => {
+        const isHidden = forceClose ? true : !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden', isHidden);
+        iconHamburger.classList.toggle('hidden', !isHidden);
+        iconClose.classList.toggle('hidden', isHidden);
+      };
+
+      mobileMenuBtn.addEventListener('click', () => toggleMobileMenu());
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => toggleMobileMenu(true));
+      });
+
+      // ギャラリーフィルタリング
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const galleryCards = document.querySelectorAll('.gallery-card');
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.dataset.filter;
+          filterBtns.forEach((b) => {
+            b.classList.remove('bg-choco', 'text-white', 'shadow-sm');
+            b.classList.add('bg-white', 'text-choco-sub', 'border', 'border-choco/15');
+          });
+          btn.classList.add('bg-choco', 'text-white', 'shadow-sm');
+          btn.classList.remove('bg-white', 'text-choco-sub', 'border', 'border-choco/15');
+
+          galleryCards.forEach((card) => {
+            const match = filter === 'all' || card.dataset.category === filter;
+            card.classList.toggle('hidden', !match);
+          });
+        });
+      });
+
+      // ギャラリーライトボックス
+      const lightboxModal = document.getElementById('lightbox-modal');
+      const lightboxTitle = document.getElementById('lightbox-title');
+      const lightboxVisual = document.getElementById('lightbox-visual');
+      const lightboxDesc = document.getElementById('lightbox-desc');
+      const lightboxTip = document.getElementById('lightbox-tip');
+      const closeLightboxBtn = document.getElementById('close-lightbox-btn');
+
+      galleryCards.forEach((card) => {
+        card.addEventListener('click', () => {
+          lightboxTitle.textContent = card.dataset.title;
+          lightboxDesc.textContent = card.dataset.desc;
+          lightboxTip.textContent = card.dataset.tip;
+          const visualEl = card.querySelector('img, svg');
+          lightboxVisual.innerHTML = '';
+          if (visualEl) {
+            const clone = visualEl.cloneNode(true);
+            clone.removeAttribute('loading');
+            clone.setAttribute('class', 'w-full h-full object-cover');
+            lightboxVisual.appendChild(clone);
+          }
+          lightboxModal.classList.remove('hidden');
+          lightboxModal.classList.add('flex');
+        });
+      });
+
+      const closeLightbox = () => {
+        lightboxModal.classList.add('hidden');
+        lightboxModal.classList.remove('flex');
+      };
+      closeLightboxBtn.addEventListener('click', closeLightbox);
+      lightboxModal.addEventListener('click', (e) => {
+        if (e.target === lightboxModal) closeLightbox();
+      });
+
+      // Q&Aアコーディオン
+      document.querySelectorAll('.accordion-trigger').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const item = trigger.closest('.accordion-item');
+          const isOpen = item.classList.toggle('is-open');
+          trigger.setAttribute('aria-expanded', String(isOpen));
+        });
+      });
+    });
+  </script>
+</body>
+</html>

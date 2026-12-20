@@ -516,10 +516,10 @@
         <!-- フィルタタブ -->
         <div class="flex flex-wrap justify-center gap-2.5 mb-12" role="tablist" aria-label="ギャラリーフィルター">
           <button type="button" data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-choco text-white transition-all shadow-sm">
-            すべて（8）
+            すべて（12）
           </button>
           <button type="button" data-filter="room" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white text-choco-sub border border-choco/15 hover:border-choco/40 transition-all">
-            お部屋・設備（4）
+            お部屋・設備（8）
           </button>
           <button type="button" data-filter="exterior" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium bg-white text-choco-sub border border-choco/15 hover:border-choco/40 transition-all">
             外観・共用部（4）
@@ -534,16 +534,7 @@
                data-desc="全室東向きで、朝日と共に気持ちよく起きることが出来ます。キッチンと洋室はアコーディオンカーテンで区切られており、閉めれば独立性の高い洋室に、オープン状態であれば広々と使えます。"
                data-tip="1K・21.45㎡。狭すぎず、広すぎず、使い勝手のいいお部屋です。">
             <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
-              <svg class="w-full h-full object-cover" viewBox="0 0 400 300" aria-hidden="true">
-                <rect width="400" height="300" fill="#F2ECE4" />
-                <polygon points="0,220 400,220 400,300 0,300" fill="#D5C2B0" />
-                <rect x="230" y="42" width="130" height="145" fill="#FFFFFF" stroke="#5D4037" stroke-width="5" />
-                <line x1="295" y1="42" x2="295" y2="187" stroke="#5D4037" stroke-width="3" />
-                <polygon points="230,187 120,260 320,260 360,187" fill="#FFF8E7" opacity="0.55" />
-                <rect x="45" y="160" width="115" height="65" rx="4" fill="#5D4037" />
-                <rect x="52" y="167" width="101" height="22" rx="2" fill="#F8F5F0" />
-                <rect x="172" y="175" width="38" height="50" rx="2" fill="#8D6E63" />
-              </svg>
+              <img src="img/room.jpg" alt="MAPLE HILLSの居室（東向きの窓とエアコン）" class="w-full h-full object-cover" loading="lazy" />
               <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">お部屋・設備</span>
             </div>
             <div class="p-5">
@@ -554,19 +545,10 @@
           <div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
                data-category="room"
                data-title="使いやすいキッチン"
-               data-desc="シンクは一人暮らしの自炊には十分な大きさです。都市ガスで経済的です。（※写真にはありませんが、2口ガスコンロ付きです）"
+               data-desc="シンクは一人暮らしの自炊には十分な大きさです。都市ガスで経済的です。2口ガスコンロ付きです。"
                data-tip="洗濯機・冷蔵庫・2口コンロ付きです。">
             <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
-              <svg class="w-full h-full object-cover" viewBox="0 0 400 300" aria-hidden="true">
-                <rect width="400" height="300" fill="#F5F1EB" />
-                <rect x="45" y="150" width="310" height="115" rx="3" fill="#4E342E" />
-                <rect x="40" y="142" width="320" height="14" rx="2" fill="#FFFFFF" />
-                <rect x="90" y="50" width="220" height="62" rx="3" fill="#D7CCC8" />
-                <path d="M150 142 v-28 a14 14 0 0 1 28 0 v6" fill="none" stroke="#8D6E63" stroke-width="5" stroke-linecap="round" />
-                <circle cx="265" cy="148" r="16" fill="#3E2723" opacity="0.25" />
-                <rect x="130" y="190" width="50" height="4" rx="2" fill="#D7CCC8" />
-                <rect x="220" y="190" width="50" height="4" rx="2" fill="#D7CCC8" />
-              </svg>
+              <img style="object-position:50% 62%" src="img/kitchen.jpg" alt="MAPLE HILLSのキッチンから居室を見た様子" class="w-full h-full object-cover" loading="lazy" />
               <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">お部屋・設備</span>
             </div>
             <div class="p-5">
@@ -590,9 +572,107 @@
           </div>
           <div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
                data-category="room"
-               data-title="トイレ・浴室"
-               data-desc="トイレはウォシュレット付。照明はセンサーLEDと快適で使いやすいようにしてあります。浴室干しが出来るようにバー設置してあります。シャワーは使いやすいシングルレバーです。"
+               data-title="浴室"
+               data-desc="浴室干しが出来るようにバー設置してあります。シャワーは使いやすいシングルレバーです。洗面台付きで、トイレとは別になっています。"
                data-tip="バストイレセパレート（ウォシュレット付き）です。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <img style="object-position:50% 68%" src="img/bath.jpg" alt="MAPLE HILLSの浴室（浴室干しバー付き）" class="w-full h-full object-cover" loading="lazy" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">お部屋・設備</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">浴室</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">浴室干しバー／シングルレバーシャワー</p>
+            </div>
+          </div>
+          <div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="room"
+               data-title="トイレ"
+               data-desc="トイレはウォシュレット付。照明はセンサーLEDと快適で使いやすいようにしてあります。浴室とは別になっています。"
+               data-tip="バストイレセパレート（ウォシュレット付き）です。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <img style="object-position:50% 58%" src="img/toilet.jpg" alt="MAPLE HILLSのトイレ（温水洗浄便座）" class="w-full h-full object-cover" loading="lazy" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">お部屋・設備</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">トイレ</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">ウォシュレット／センサーLED照明</p>
+            </div>
+          </div>
+          <div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="room"
+               data-title="備え付けの洗濯機"
+               data-desc="2026年から洗濯機を備え付けました。室内洗濯機置き場に設置してあります。引っ越しの際の負担も少なくなります。"
+               data-tip="洗濯機・冷蔵庫付きです。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <img style="object-position:50% 55%" src="img/washer.jpg" alt="MAPLE HILLSに備え付けの洗濯機" class="w-full h-full object-cover" loading="lazy" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">お部屋・設備</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">備え付けの洗濯機</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">室内洗濯機置き場／備え付け</p>
+            </div>
+          </div>
+          <div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="room"
+               data-title="備え付けの冷蔵庫"
+               data-desc="2026年から冷蔵庫を備え付けました。初期費用を抑えられるだけでなく、引っ越しの際も負担が少なくなります。"
+               data-tip="冷蔵庫・洗濯機付きです。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <img style="object-position:50% 55%" src="img/fridge.jpg" alt="MAPLE HILLSに備え付けの冷蔵庫" class="w-full h-full object-cover" loading="lazy" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">お部屋・設備</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">備え付けの冷蔵庫</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">2ドア冷蔵庫／備え付け</p>
+            </div>
+          </div>
+          <div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="room"
+               data-title="間取り図"
+               data-desc="洋室7帖の1K（21.45㎡）です。キッチンと洋室はアコーディオンカーテンで区切られており、収納も備えています。2階はバルコニー付きです。"
+               data-tip="1K・21.45㎡。バス・トイレ別です。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <img src="img/floorplan.jpg" alt="MAPLE HILLSの間取り図（洋室7帖・1K）" class="w-full h-full object-contain bg-white" loading="lazy" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">お部屋・設備</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">間取り図</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">洋室7帖／1K・21.45㎡</p>
+            </div>
+          </div>
+<div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="exterior"
+               data-title="お部屋へのアプローチ"
+               data-desc="自転車置き場からお部屋へ続くアプローチと外階段です。"
+               data-tip="集合ポストはエントランスに設置してあります。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <img src="img/approach.jpg" alt="お部屋へのアプローチ" class="w-full h-full object-cover" loading="lazy" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">外観・共用部</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">お部屋へのアプローチ</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">お部屋へのアプローチ1F</p>
+            </div>
+          </div>
+<div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="exterior"
+               data-title="自転車置場とバイク置場（無料）"
+               data-desc="屋根付き自転車置き場は無料です。原付バイクも駐車無料です。"
+               data-tip="屋根付きなので、雨の日も安心です。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <img src="img/bicycle2.jpg" alt="自転車置場とバイク置場" class="w-full h-full object-cover" loading="lazy" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">外観・共用部</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">自転車置場とバイク置場（無料）</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">屋根付き・駐車無料</p>
+            </div>
+          </div>
+<div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="exterior"
+               data-title="集合ポスト・共用部"
+               data-desc="集合ポスト、消火器は1F・2Fに設置しています。もしもに備え、トラブル時の連絡先を玄関ドアに表示してあります。"
+               data-tip="管理体制は管理会社と大家ホットラインです。">
             <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
               <svg class="w-full h-full object-cover" viewBox="0 0 400 300" aria-hidden="true">
                 <rect width="400" height="300" fill="#EFEAE2" />
@@ -601,13 +681,42 @@
                 <path d="M156 168 L196 130 L224 154 L238 142 L246 168 Z" fill="#8D6E63" opacity="0.7" />
                 <text x="200" y="208" text-anchor="middle" fill="#8D6E63" font-size="12" letter-spacing="3">PHOTO</text>
               </svg>
-              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">お部屋・設備</span>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">外観・共用部</span>
             </div>
             <div class="p-5">
-              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">トイレ・浴室</h3>
-              <p class="text-xs text-choco-accent leading-relaxed">ウォシュレット／浴室干しバー付き</p>
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">集合ポスト・共用部</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">集合ポスト／消火器は1F・2Fに設置</p>
             </div>
           </div>
+<div class="gallery-card group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-choco/5 transition-all cursor-pointer"
+               data-category="exterior"
+               data-title="防犯面も安心な夜のライトアップ"
+               data-desc="防犯対策としてライトアップ。周辺は街灯のある、落ち着いた住宅地です。"
+               data-tip="女性の方でも安心してお過ごしいただけます。">
+            <div class="aspect-[4/3] w-full overflow-hidden relative bg-[#EAE3DA]">
+              <svg class="w-full h-full object-cover" viewBox="0 0 400 300" aria-hidden="true">
+                <defs>
+                  <radialGradient id="entryGlow" cx="50%" cy="35%" r="55%">
+                    <stop offset="0%" stop-color="#FFE0A3" stop-opacity="0.9" />
+                    <stop offset="50%" stop-color="#D99B52" stop-opacity="0.3" />
+                    <stop offset="100%" stop-color="#261B19" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <rect width="400" height="300" fill="#261B19" />
+                <circle cx="200" cy="105" r="115" fill="url(#entryGlow)" />
+                <rect x="135" y="110" width="130" height="160" fill="#3E2723" stroke="#5D4037" stroke-width="2" />
+                <rect x="165" y="135" width="70" height="135" fill="#5D4037" />
+                <rect x="175" y="148" width="50" height="55" fill="#FFE0A3" opacity="0.75" />
+                <rect x="188" y="88" width="24" height="14" rx="2" fill="#FFF3D6" />
+              </svg>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 text-[10px] font-medium text-choco tracking-wider">外観・共用部</span>
+            </div>
+            <div class="p-5">
+              <h3 class="font-mincho text-base font-semibold text-choco mb-1.5">防犯面も安心な夜のライトアップ</h3>
+              <p class="text-xs text-choco-accent leading-relaxed">防犯対策としてライトアップ</p>
+            </div>
+          </div>
+
           
       </div>
     </section>
